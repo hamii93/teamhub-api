@@ -23,11 +23,11 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-username/teamhub-api.git"
+    "url": "git+https://github.com/hamed/teamhub-api.git"
   },
-  "homepage": "https://github.com/your-username/teamhub-api",
+  "homepage": "https://github.com/hamed/teamhub-api",
   "bugs": {
-    "url": "https://github.com/your-username/teamhub-api/issues"
+    "url": "https://github.com/hamed/teamhub-api/issues"
   },
   "type": "module",
   "dependencies": {
